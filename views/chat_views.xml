@@ -1,0 +1,34 @@
+<odoo>
+    <record id="auto_respons_list_id" model="ir.ui.view">
+        <field name="name">chatbot.auto.respons.list</field>
+        <field name="model">chatbot.auto.respons</field>
+        <field name="arch" type="xml">
+            <list string="Chat History">
+                <field name="id"/>
+                <field name="question"/>
+                <field name="respons"/>
+            </list>
+        </field>
+    </record>
+    <record id="auto_respons_form_id" model="ir.ui.view">
+        <field name="name">chatbot.auto.respons.form</field>
+        <field name="model">chatbot.auto.respons</field>
+        <field name="arch" type="xml">
+            <form string="Auto Respons">
+                <sheet>
+                  <group>
+                      <field name="id" readonly="1"/>
+                      <field name="question"/>
+                      <field name="respons"/>
+                  </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="auto_chatbot_action_id" model="ir.actions.act_window">
+        <field name="name">chatbot.auto.respons.action</field>
+        <field name="res_model">chatbot.auto.respons</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

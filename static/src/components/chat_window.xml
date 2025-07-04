@@ -1,0 +1,19 @@
+<t t-name="chatbot.ChatWindow" owl="1">
+  <div class="o_chat_container d-flex flex-column" style="height: 100%; padding: 1rem;">
+    <!-- الرسائل -->
+    <div t-ref="messagesBox" id="scrollBox" class="o_chat_messages flex-grow-1 overflow-auto mb-3" style="padding: 0.5rem; border: 1px solid #ccc; border-radius: 8px;">
+      <t t-foreach="messages" t-as="msg" t-key="msg.create_date">
+        <div t-attf-class="d-flex mb-2 #{msg.author === 'user' ? 'justify-content-end' : 'justify-content-start'}">
+          <div t-attf-class="px-3 py-2 rounded shadow-sm #{msg.author === 'user' ? 'bg-primary text-white' : 'bg-light'}" style="max-width: 70%;">
+            <t t-esc="msg.body"/>
+          </div>
+        </div>
+      </t>
+    </div>
+
+    <!-- إدخال الرسالة -->
+    <div class="o_chat_input d-flex">
+      <input class="form-control me-2" placeholder="اكتب رسالتك..." t-on-keydown="sendMessage" />
+    </div>
+  </div>
+</t>

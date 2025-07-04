@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_chatbot_message,chatbot.message,model_chatbot_message,,1,1,1,1
+access_chatbot_auto_respons,chatbot.auto.respons,model_chatbot_auto_respons,,1,1,1,1

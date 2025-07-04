@@ -1,0 +1,11 @@
+<odoo>
+    <record id="chatbot_action_id" model="ir.actions.client">
+        <field name="name">ChatBot</field>
+        <field name="tag">chatbot.chat_window</field>
+        <field name="target">main</field>
+    </record>
+
+    <menuitem id="menu_chatbot_root" name="ChatBot" sequence="10"/>
+    <menuitem id="menu_chat_window" name="Open Chat" parent="menu_chatbot_root" action="chatbot_action_id"/>
+    <menuitem id="menu_auto_respons_id" name="Auto Respons" parent="menu_chatbot_root" action="auto_chatbot_action_id"/>
+</odoo>
